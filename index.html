@@ -1,11 +1,21 @@
 <!DOCTYPE html>
 <html>
     <head>
-    <title>My Website</title>
+        <title>My Website</title>
     </head>
     <body>
-        <p>My name is allan bwambale. i stay in kasese district. my village is called kasenyi. i am a software engineer and i love to code. i have been coding for 5 years now and i have worked on many projects. i am passionate about technology and i love to learn new things. i am also a team player and i enjoy working with others.</p>
-        <p>my village is called kasenyi. i am a software engineer and i love to code. i have been coding for 5 years now and i have worked on many projects. i am passionate about technology and i love to learn new things. i am also a team player and i enjoy working with others.</p>
-        <p>web development is my passion.</p>
+        <p>My name is Allan Bwambale. I stay in Kasese District. My village is called Kasenyi. I am a software engineer and I love to code. I have been coding for 5 years now and I have worked on many projects.</p>
+        <p>I am passionate about technology and I love web development.</p>
+        <p>Web development is my passion.</p>
+
+        <button id="greetingButton">Say hello</button>
+
+        <script>
+            const greetingButton = document.getElementById("greetingButton");
+
+            greetingButton.addEventListener("click", () => {
+                alert("Hello! Welcome to Allan's website.");
+            });
+        </script>
     </body>
 </html>
